@@ -133,4 +133,6 @@ dmypy.json
 *.rs.bk
 
 # VSCODE
-.vscode/
+.vscode/build/
+install/
+log/
